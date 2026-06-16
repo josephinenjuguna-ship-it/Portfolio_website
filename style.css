@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #F7F2E7;
+  color: #1A1A1F;
+  line-height: 1.6;
+}
+
+
+.navbar {
+  background-color: #333;
+  font-size: 1.2rem;
+  padding: 1rem;
+  text-align: center;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar li {
+  display: inline;
+  margin: 0 1em;
+}
+
+.navbar a {
+  color: #fff;
+}
+
+
+
+.main-content {
+  padding-top: 5rem;
+}
+
+.main content section{
+  padding:2em 1em;
+  text-align: center;
+}
+
+#home h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5em;
+}
+
+#home p {
+  font-size: 1.2rem;
+  color: #666;
+  }
+
+.portfolio-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding: 1rem;
+}
+
+.portfolio-item {
+  background-color: #fff;
+  border-radius: 1px solid #ddd;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 30%;
+  padding: 1.5em;
+  margin: 1rem;
+  box-sizing: border-box;
+  transition: transform 0.3s ease;
+}
+
+.portfolio-item img {
+  width: 100%;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.portfolio-item h3 {
+  font-weight: bold;
+  margin-bottom: 0.5em;
+}
+
+.portfolio-item p {
+  font-size: 0.5em;
+  color: #666;
+}
+
+.portfolio-item:hover{
+  transform:scale(1.05);
+}
+
+
+#footer {
+  background-color: #222;
+  color: #fff;
+  text-align: center;
+  padding: 2em;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+
